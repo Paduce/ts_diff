@@ -1,0 +1,26 @@
+[project]
+name = "ts-diff"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Pablo Duce", email = "pduce@proton.me" }
+]
+requires-python = "==3.12.*"
+dependencies = [
+    "numpy",
+    "torch",
+    "matplotlib",
+    "scikit-learn",
+    "ipykernel",
+    "numba",
+    "pandas",
+    "pysiglib @ git+https://github.com/Paduce/pySigLib",
+]
+
+[project.scripts]
+ts-diff = "ts_diff:main"
+
+[build-system]
+requires = ["uv_build>=0.8.0,<0.9"]
+build-backend = "uv_build"
